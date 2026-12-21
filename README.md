@@ -51,29 +51,33 @@ SOC-Incident-Investigation-and-Response/
 │
 ├── 01-Incident-Scenario-and-Investigation-Triage/
 │   ├── README.md
-│   ├── 01_Sysmon_Event_Distribution.png
-│   ├── 02_Controlled_PowerShell_Network_Connection.png
-│   ├── 03_PowerShell_Process_Network_Correlation.png
-│   └── 04_Benign_Connectivity_Test.png
+│   └── Screenshots/
+│       ├── 01_Sysmon_Event_Distribution.png
+│       ├── 02_Controlled_PowerShell_Network_Connection.png
+│       ├── 03_PowerShell_Process_Network_Correlation.png
+│       └── 04_Benign_Connectivity_Test.png
 │
 ├── 02-IOC-Investigation-and-Threat-Intelligence/
 │   ├── README.md
-│   ├── 05_VirusTotal_IP_Reputation.png
-│   ├── 06_AbuseIPDB_IP_Reputation.png
-│   ├── 07_ARIN_WHOIS_IP_Registration.png
-│   ├── 08_Reverse_DNS_Lookup.png
-│   └── 09_VirusTotal_Second_IP_Reputation.png
+│   └── Screenshots/
+│       ├── 05_VirusTotal_IP_Reputation.png
+│       ├── 06_AbuseIPDB_IP_Reputation.png
+│       ├── 07_ARIN_WHOIS_IP_Registration.png
+│       ├── 08_Reverse_DNS_Lookup.png
+│       └── 09_VirusTotal_Second_IP_Reputation.png
 │
 ├── 03-Incident-Timeline-and-Impact-Assessment/
 │   ├── README.md
-│   ├── 10_Incident_Timeline_Correlation.png
-│   └── 11_External_Connection_Verification.png
+│   └── Screenshots/
+│       ├── 10_Incident_Timeline_Correlation.png
+│       └── 11_External_Connection_Verification.png
 │
 ├── 04-Incident-Response-and-Remediation/
 │   ├── README.md
-│   └── 12_Evidence_Preservation_Sysmon_Logs.png
+│   └── Screenshots/
+│       └── 12_Evidence_Preservation_Sysmon_Logs.png
 │
-├── 05-Final-Investigation-Report/
+├── 05-Final-Investigation-Report-and-MITRE-Mapping/
 │   └── README.md
 │
 └── Reports/
