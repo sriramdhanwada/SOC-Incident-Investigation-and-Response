@@ -129,7 +129,7 @@ SOC-Incident-Investigation-and-Response/
 
 **Outcome:** Applied evidence-based response decisions without unnecessary containment actions.
 
-### Section 05 – Final Investigation Reporting
+### Section 05 – Final Investigation Report and MITRE Mapping
 
 - Consolidated investigation findings.
 - Documented the MITRE ATT&CK mapping.
